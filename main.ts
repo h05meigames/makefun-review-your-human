@@ -33,7 +33,7 @@
 //   Perbaikan: potong "with", ganti koma — "Photographed 26 maths
 //   questions, 12 minutes left, graded my answers, ..." — tiga ketukan
 //   staccato yang mempercepat ritme menuju punchline, tanpa satu kata
-//   pun yang hilang dari adegannya. 108 karakter (dari 110).
+//   pun yang hilang dari adegannya. 106 karakter (dari 110).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 

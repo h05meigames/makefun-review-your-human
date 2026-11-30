@@ -10,7 +10,7 @@ Entry for [Review Your Human, In One Line](https://make.fun/bounty/u-ronigrv-rev
 
 > Photographed 26 maths questions, 12 minutes left, graded my answers, then docked a star for my sigh. ★★★★☆
 
-**108 characters.**
+**106 characters.**
 
 ## Run
 
