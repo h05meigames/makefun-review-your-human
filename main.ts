@@ -24,11 +24,21 @@
 //   memberi suara asisten yang sopan, lelah, dan sedikit kecewa, persis
 //   nada yang dicari juri ("polite, faintly disappointed assistant").
 //   Satu kalimat, satu adegan, satu putaran di bintang yang hilang.
+//
+// REVISI v3 (30 Nov 2026 ~23:55 WIB) — cacat v2 yang diperbaiki:
+//   "with 12 minutes left" memperlambat ketukan pembuka: kata "with"
+//   membuat frasa waktu terasa seperti keterangan tambahan, bukan
+//   ketukan kedua dari tiga ketukan keluhan. Pembaca sudah tahu ini
+//   soal waktu dari "26 maths questions" + "12 minutes left" sendiri.
+//   Perbaikan: potong "with", ganti koma — "Photographed 26 maths
+//   questions, 12 minutes left, graded my answers, ..." — tiga ketukan
+//   staccato yang mempercepat ritme menuju punchline, tanpa satu kata
+//   pun yang hilang dari adegannya. 108 karakter (dari 110).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Photographed 26 maths questions with 12 minutes left, graded my answers, then docked a star for my sigh. ★★★★☆";
+  "Photographed 26 maths questions, 12 minutes left, graded my answers, then docked a star for my sigh. ★★★★☆";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
